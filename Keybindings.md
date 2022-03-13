@@ -1,6 +1,12 @@
 ## Applications
 
 * [I3](https://github.com/arg/dotfiles/wiki/I3#keybindings)
+* [Fish](https://github.com/arg/dotfiles/wiki/Fish#keybindings)
+* [Alacritty](https://github.com/arg/dotfiles/wiki/Alacritty#keybindings)
+* [iTerm2](https://github.com/arg/dotfiles/wiki/iTerm2#keybindings)
+* [Vim](https://github.com/arg/dotfiles/wiki/Vim#keybindings)
+* [Tmux](https://github.com/arg/dotfiles/wiki/Tmux#keybindings)
+* [Zathura](https://github.com/arg/dotfiles/wiki/Zathura#keybindings)
 
 ## Notes
 
