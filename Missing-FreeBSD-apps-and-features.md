@@ -18,7 +18,7 @@
 
 ### Steam
 
-* Some work done for https://www.freshports.org/games/linux-steam-utils/
+* Some work done: https://www.freshports.org/games/linux-steam-utils/
 
 ### Slack
 
@@ -32,8 +32,8 @@
 
 ### Synology Drive
 
-* Not a chance:rofl:
-* Use NFS, Rsync, Syncthing instead
+* Not a chance :facepalm:
+* Use NFS, Rsync or Syncthing instead
 
 ### Ledger Live
 
