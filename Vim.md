@@ -15,7 +15,7 @@
 | <kbd>⌃/</kbd>  | NV   | toggle line comment             |
 | <kbd>⌃S</kbd>  | N    | format code                     |
 | <kbd>⌃Q</kbd>  | N    | open terminal                   |
-| <kbd>⌃Q</kbd>  | T    | unfocus terminal                |
+| <kbd>⌃Q</kbd>  | T    | close terminal                |
 | <kbd>⌃]</kbd>  | N    | go to definition                |
 | <kbd>⇧J</kbd>  | N    | page down                       |
 | <kbd>⇧K</kbd>  | N    | page up                         |
