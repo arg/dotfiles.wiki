@@ -23,17 +23,21 @@
 ### Slack
 
 * Use browser: https://freebsdfoundation.org/blog/status-of-online-conference-software-on-freebsd/
+* Tested:
+  * Firefox: works, but freezes the browser upon opening channels
+  * Chromium: no issues so far
 
 ### Zoom
 
 * Use browser: https://freebsdfoundation.org/blog/status-of-online-conference-software-on-freebsd/
 * "Sound doesn't yet work": https://www.freshports.org/net-im/zoom/
   * Because of https://devforum.zoom.us/t/please-support-oss-open-sound-system-as-an-audio-backend/30623
+* One more way to run Zoom: Windows 10 VM with Bhyve, passthru a USB controller where webcam and microphone a connected to
 
 ### Synology Drive
 
 * Not a chance :facepalm:
-* Use NFS, Rsync or Syncthing instead
+* Use NFS, Rsync, Rclone or Syncthing instead
 
 ### Ledger Live
 
@@ -41,4 +45,5 @@
 
 ### DOSBox-X
 
-* We may have a chance: https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=258919
+* ~We may have a chance: https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=258919~
+* Added: https://www.freshports.org/emulators/dosbox-x/ :tada: 
