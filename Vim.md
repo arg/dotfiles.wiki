@@ -1,36 +1,38 @@
 ## Keybindings
 
-| Key            | Mode | Action                          |
-|:--------------:|:----:|---------------------------------|
-| <kbd>⌃T</kbd>  | N    | new buffer                      |
-| <kbd>⌃N</kbd>  | N    | open file tree                  |
-| <kbd>⌃M</kbd>  | N    | open symbols browser            |
-| <kbd>↹</kbd>   | N    | next buffer                     |
-| <kbd>⇧↹</kbd>  | N    | previous buffer                 |
-| <kbd>⌃W</kbd>  | N    | close buffer                    |
-| <kbd>⌃O</kbd>  | N    | open file                       |
-| <kbd>⌃G</kbd>  | N    | search in all files             |
-| <kbd>⌃F</kbd>  | N    | LSP search in current file      |
-| <kbd>⌃T</kbd>  | N    | LSP search in all files         |
-| <kbd>⌃/</kbd>  | NV   | toggle line comment             |
-| <kbd>⌃S</kbd>  | N    | format code                     |
-| <kbd>⌃Q</kbd>  | N    | open terminal                   |
-| <kbd>⌃Q</kbd>  | T    | close terminal                |
-| <kbd>⌃]</kbd>  | N    | go to definition                |
-| <kbd>⇧J</kbd>  | N    | page down                       |
-| <kbd>⇧K</kbd>  | N    | page up                         |
-| <kbd>⌃H</kbd>  | N    | navigate left                   |
-| <kbd>⌃J</kbd>  | N    | navigate down                   |
-| <kbd>⌃K</kbd>  | N    | navigate up                     |
-| <kbd>⌃L</kbd>  | N    | navigate right                  |
-| <kbd>⌃⎵</kbd>  | N    | toggle folding                  |
-| <kbd>/-/</kbd> | N    | clear selection                 |
-| <kbd>t-n</kbd> | N    | run nearest test                |
-| <kbd>t-f</kbd> | N    | test current file               |
-| <kbd>t-s</kbd> | N    | run full test suite             |
-| <kbd>⌃⎵</kbd>  | I    | show completion suggestions (C) |
-| <kbd>↹</kbd>   | I(C) | next completion suggestion      |
-| <kbd>⇧↹</kbd>  | I(C) | previous completion suggestion  |
-| <kbd>⏎</kbd>   | I(C) | accept completion suggestion    |
+| Key              | Mode | Action                          |
+|:----------------:|:----:|---------------------------------|
+| <kbd>⌃T</kbd>    | N    | new buffer                      |
+| <kbd>⌃N</kbd>    | N    | open file tree                  |
+| <kbd>⌃M</kbd>    | N    | open symbols browser            |
+| <kbd>↹</kbd>     | N    | next buffer                     |
+| <kbd>⇧↹</kbd>    | N    | previous buffer                 |
+| <kbd>⌃W</kbd>    | N    | close buffer                    |
+| <kbd>⌃O</kbd>    | N    | open file                       |
+| <kbd>⌃G</kbd>    | N    | search in all files             |
+| <kbd>⌃F</kbd>    | N    | LSP search in current file      |
+| <kbd>⌃T</kbd>    | N    | LSP search in all files         |
+| <kbd>⌃/</kbd>    | NV   | toggle line comment             |
+| <kbd>⌃S</kbd>    | N    | format code                     |
+| <kbd>⌃Q</kbd>    | N    | open terminal                   |
+| <kbd>⌃Q</kbd>    | T    | close terminal                  |
+| <kbd>⌃]</kbd>    | N    | go to definition                |
+| <kbd>⇧J</kbd>    | N    | page down                       |
+| <kbd>⇧K</kbd>    | N    | page up                         |
+| <kbd>⌃H</kbd>    | N    | navigate left                   |
+| <kbd>⌃J</kbd>    | N    | navigate down                   |
+| <kbd>⌃K</kbd>    | N    | navigate up                     |
+| <kbd>⌃L</kbd>    | N    | navigate right                  |
+| <kbd>⌃⎵</kbd>    | N    | toggle folding                  |
+| <kbd>/-/</kbd>   | N    | clear selection                 |
+| <kbd>t-n</kbd>   | N    | run nearest test                |
+| <kbd>t-f</kbd>   | N    | test current file               |
+| <kbd>t-s</kbd>   | N    | run full test suite             |
+| <kbd>⎵-t-m</kbd> | N    | toggle table mode               |
+| <kbd>⎵-t-t</kbd> | N    | make table out of CSV           |
+| <kbd>⌃⎵</kbd>    | I    | show completion suggestions (C) |
+| <kbd>↹</kbd>     | I(C) | next completion suggestion      |
+| <kbd>⇧↹</kbd>    | I(C) | previous completion suggestion  |
+| <kbd>⏎</kbd>     | I(C) | accept completion suggestion    |
 
 Leader key is set to <kbd>⎵</kbd> (space).
