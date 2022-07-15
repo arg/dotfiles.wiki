@@ -31,9 +31,9 @@
 | <kbd>⌃H</kbd>    | I    | previous Copilot's suggestion   |
 | <kbd>⎵-t-m</kbd> | N    | toggle table mode               |
 | <kbd>⎵-t-t</kbd> | N    | make table out of CSV           |
-| <kbd>⌃⎵</kbd>    | I    | show completion suggestions (C) |
-| <kbd>↹</kbd>     | I(C) | next completion suggestion      |
-| <kbd>⇧↹</kbd>    | I(C) | previous completion suggestion  |
-| <kbd>⏎</kbd>     | I(C) | accept completion suggestion    |
+| <kbd>⌃P</kbd>    | I    | show tag completions (C)        |
+| <kbd>⌃⎵</kbd>    | I    | show LSP completions (C)        |
+| <kbd>↹</kbd>     | I(C) | select next completion          |
+| <kbd>⇧↹</kbd>    | I(C) | select previous completion      |
 
 Leader key is set to <kbd>⎵</kbd> (space).
