@@ -16,6 +16,7 @@
 | <kbd>⌃S</kbd>    | N    | format code                     |
 | <kbd>⌃Q</kbd>    | N    | open terminal                   |
 | <kbd>⌃Q</kbd>    | T    | close terminal                  |
+| <kbd>⌃W</kbd>    | T    | exit insert mode in terminal    |
 | <kbd>⌃]</kbd>    | N    | go to definition                |
 | <kbd>⇧J</kbd>    | N    | page down                       |
 | <kbd>⇧K</kbd>    | N    | page up                         |
@@ -25,9 +26,9 @@
 | <kbd>⌃L</kbd>    | N    | navigate right                  |
 | <kbd>⌃⎵</kbd>    | N    | toggle folding                  |
 | <kbd>/-/</kbd>   | N    | clear selection                 |
-| <kbd>t-n</kbd>   | N    | run nearest test                |
-| <kbd>t-f</kbd>   | N    | test current file               |
-| <kbd>t-s</kbd>   | N    | run full test suite             |
+| <kbd>⌃L</kbd>    | I    | accept Copilot's suggestion     |
+| <kbd>⌃L</kbd>    | I    | next Copilot's suggestion       |
+| <kbd>⌃H</kbd>    | I    | previous Copilot's suggestion   |
 | <kbd>⎵-t-m</kbd> | N    | toggle table mode               |
 | <kbd>⎵-t-t</kbd> | N    | make table out of CSV           |
 | <kbd>⌃⎵</kbd>    | I    | show completion suggestions (C) |
