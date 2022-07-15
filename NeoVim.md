@@ -1,5 +1,7 @@
 ## Keybindings
 
+⚠️ Leader key is set to <kbd>⎵</kbd> (space).
+
 | Key              | Mode | Action                          |
 |:----------------:|:----:|---------------------------------|
 | <kbd>⌃T</kbd>    | N    | new buffer                      |
@@ -35,5 +37,3 @@
 | <kbd>⌃⎵</kbd>    | I    | show LSP completions (C)        |
 | <kbd>↹</kbd>     | I(C) | select next completion          |
 | <kbd>⇧↹</kbd>    | I(C) | select previous completion      |
-
-Leader key is set to <kbd>⎵</kbd> (space).
