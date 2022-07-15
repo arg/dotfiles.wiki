@@ -41,7 +41,7 @@
 
 ### Ledger Live
 
-* Anything? https://github.com/LedgerHQ/ledger-live-desktop/issues?q=freebsd
+* Anything? https://github.com/LedgerHQ/ledger-live/issues?q=freebsd
 
 ### DOSBox-X
 
