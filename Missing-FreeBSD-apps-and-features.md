@@ -1,6 +1,7 @@
 ### Bhyve: GPU passthrough
 
-* ROM emulation is required: https://reviews.freebsd.org/D33129
+* ~ROM emulation is required: https://reviews.freebsd.org/D33129~
+  * Implemented 🎉 
 * "Abandoned" (AMD): https://reviews.freebsd.org/D27456
 * Nvidia?
 
