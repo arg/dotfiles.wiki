@@ -40,6 +40,7 @@
 
 * Not a chance :facepalm:
 * Use NFS, Rsync, Rclone or Syncthing instead
+  * Don't use Synology NAS anymore, Rclone is perfect :tada:
 
 ### Ledger Live
 
