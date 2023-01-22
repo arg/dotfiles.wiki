@@ -25,7 +25,8 @@
 
 * Use browser: https://freebsdfoundation.org/blog/status-of-online-conference-software-on-freebsd/
 * Tested:
-  * ~Firefox: works, but freezes the browser upon opening channels~ works fine
+  * ~Firefox: works, but freezes the browser upon opening channels~
+    * works fine :tada:
   * Chromium: no issues so far
 
 ### Zoom
